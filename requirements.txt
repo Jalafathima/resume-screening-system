@@ -1,0 +1,7 @@
+spacy 
+scikit-learn 
+pandas 
+numpy 
+streamlit 
+pdfminer.six
+python -m spacy download en_core_web_sm
