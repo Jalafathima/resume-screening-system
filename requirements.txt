@@ -1,7 +1,7 @@
-spacy 
-scikit-learn 
-pandas 
-numpy 
-streamlit 
-pdfminer.six
-python -m spacy download en_core_web_sm
+streamlit==1.28.0
+pandas==2.0.3
+plotly==5.18.0
+scikit-learn==1.3.2
+spacy==3.6.1
+pdfminer.six==20221105
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.6.0/en_core_web_sm-3.6.0-py3-none-any.whl
